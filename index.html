@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+           
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .bmi-container {
+            background:white;
+            padding: 25px;
+            width: 300px;
+            border-radius: 10px;
+            text-align: center;
+          box-shadow: 0px 0px 8px;
+        }
+
+        input {
+            width: 250px;
+            padding: 8px;
+            margin: 8px ;
+        }
+
+        button {
+            padding: 10px 15px;
+            background: #007bff;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        
+    </style>
+</head>
+
+
+<body>
+    <div class="bmi-container">
+        <h2>BMI Calculator</h2>
+
+        <input type="number" id="weight" placeholder="Enter weight (kg)">
+        <input type="number" id="height" placeholder="Enter height (cm)">
+
+        <button id="calculateBtn">Calculate BMI</button>
+
+        <p id="error"></p>
+        <h3 id="result"></h3>
+        <h4 id="category"></h4>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
